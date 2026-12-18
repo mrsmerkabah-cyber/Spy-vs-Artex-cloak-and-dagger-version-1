@@ -1,0 +1,6 @@
+{
+  "name": "Spy vs Artex",
+  "description": "Spy vs Artex — two playable cover games (Maze Heist & WOPR-style Wargames Sim) hiding an interactive 5-cache secret schematic archive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

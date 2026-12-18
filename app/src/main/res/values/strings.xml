@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Spy vs Artex</string>
+    <string name="nav_maze">Maze Heist</string>
+    <string name="nav_wargames">Wargames</string>
+    <string name="nav_archive">Archive</string>
+    <string name="how_to_play">How to Play</string>
+    <string name="sound_toggle_on">Mute retro sound</string>
+    <string name="sound_toggle_off">Enable retro sound</string>
+    <string name="restart_level">Restart Level</string>
+    <string name="restart_sim">Restart Sim</string>
+    <string name="export_html">Save .HTML</string>
+    <string name="open_viewer">Display</string>
+    <string name="close_viewer">Close</string>
+</resources>
